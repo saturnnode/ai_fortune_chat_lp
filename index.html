@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI占いチャット | 星とAIが導くあなたの運命🔮</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>🔮 AI占いチャット</h1>
+    <p>星の導きとAIの叡智で、あなたの今日の運勢を占います。</p>
+    <button id="startChat">占いを始める</button>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>🌙 AI占いとは？</h2>
+    <p>
+      「AI占いチャット」は、あなたの言葉から心理や星の流れを読み解き、  
+      恋愛運・仕事運・金運などをAIが分析してアドバイスをお届けします。
+    </p>
+
+    <div class="features">
+      <div>
+        <h3>💫 高精度AIリーディング</h3>
+        <p>最新AIがあなたの感情と流れを解析し、今必要なメッセージを届けます。</p>
+      </div>
+      <div>
+        <h3>💖 多ジャンル対応</h3>
+        <p>恋愛・仕事・金運・人間関係、どんな相談にも柔軟に答えます。</p>
+      </div>
+      <div>
+        <h3>🌟 登録不要・すぐ体験</h3>
+        <p>無料で、誰でも今すぐAI占いを始められます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How To Use -->
+  <section class="steps">
+    <h2>🔮 ご利用の流れ</h2>
+    <div class="step-grid">
+      <div><span>①</span><p>「占いを始める」ボタンを押す</p></div>
+      <div><span>②</span><p>チャットで質問を入力</p></div>
+      <div><span>③</span><p>AIがあなたの運勢を占います</p></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>🌈 利用者の声</h2>
+    <div class="voices">
+      <blockquote>「AIとは思えないほど優しくて前向きになれました！」<br><span>— 20代 女性</span></blockquote>
+      <blockquote>「仕事の悩みを聞いてもらってスッキリ！また相談したい。」<br><span>— 30代 男性</span></blockquote>
+      <blockquote>「寝る前の癒しタイムに使っています✨」<br><span>— 40代 女性</span></blockquote>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AI Fortune Chat | Created with 💜 by チョー</p>
+  </footer>
+
+  <!-- Chatbot -->
+  <div id="chatbot" class="chatbot hidden">
+    <div class="chat-header">
+      <span>✨ AI占いチャット ✨</span>
+      <button id="closeChat" class="close-btn">×</button>
+    </div>
+    <div id="chatBody" class="chat-body">
+      <div class="message bot">こんにちは、あなたの運勢を占いますか？</div>
+    </div>
+    <div class="chat-input">
+      <input id="userInput" type="text" placeholder="質問を入力してください..." />
+      <button id="sendBtn">送信</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

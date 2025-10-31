@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  background: linear-gradient(135deg, #f9d7ff, #ffe5ec, #fff3b0);
+  color: #4b0082;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  padding: 10vh 5%;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+button {
+  background: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #732d91;
+}
+
+/* About / Steps / Testimonials */
+.about, .steps, .testimonials {
+  padding: 60px 10%;
+  background: rgba(255,255,255,0.7);
+  border-radius: 20px;
+  margin: 40px auto;
+  max-width: 1000px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+h2 {
+  color: #6a1b9a;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.step-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.step-grid div {
+  text-align: center;
+  margin: 10px;
+}
+
+.step-grid span {
+  display: block;
+  background: #8e44ad;
+  color: white;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+}
+
+.testimonials blockquote {
+  background: #fffafc;
+  border-left: 5px solid #d18be2;
+  padding: 15px 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 600px;
+  font-style: italic;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 20px;
+  background: #8e44ad;
+  color: white;
+  font-size: 0.9rem;
+}
+
+/* Chatbot */
+.chatbot {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 320px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+}
+
+.chat-header {
+  background: #8e44ad;
+  color: white;
+  padding: 10px 12px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #ffccff;
+}
+
+.chat-body {
+  padding: 15px;
+  flex: 1;
+  overflow-y: auto;
+  background: #fdf7ff;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+.user {
+  background: #e0b0ff;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.bot {
+  background: #fff;
+  border: 1px solid #e2d1f9;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+.chat-input button {
+  border-radius: 0;
+}
